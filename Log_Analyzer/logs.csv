@@ -1,0 +1,5 @@
+usuario,ip,evento
+dan,192.168.1.10,login
+joao,192.168.1.15,login
+dan,192.168.1.10,logout
+maria,192.168.1.20,login
